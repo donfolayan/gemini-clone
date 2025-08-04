@@ -1,0 +1,48 @@
+/* Google Sans Regular */
+@font-face {
+  font-family: "Google Sans";
+  src: url(/google-sans/GoogleSans-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Google Sans Medium */
+@font-face {
+  font-family: "Google Sans";
+  src: url(/google-sans/GoogleSans-Medium.ttf) format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Google Sans Bold */
+@font-face {
+  font-family: "Google Sans";
+  src: url(/google-sans/GoogleSans-Bold.ttf) format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Google Sans Italic */
+@font-face {
+  font-family: "Google Sans";
+  src: url(/google-sans/GoogleSans-Italic.ttf) format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Google Sans";
+  font-weight: 400;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+}
